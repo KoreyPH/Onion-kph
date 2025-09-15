@@ -31,6 +31,8 @@ setRGBValues() {
             endB=80;  endG=110; endR=140 ;;
         4)
             endB=70;  endG=105; endR=140 ;;
+        5)
+            endB=40;  endG=90; endR=140 ;;
         *)
             endB=128; endG=128; endR=128 ;;
     esac

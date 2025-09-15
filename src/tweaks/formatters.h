@@ -27,7 +27,7 @@
 
 #define BLUELIGHT_LABELS                                                          \
     {                                                                             \
-        "Subtle 1/5", "Moderate 2/5", "Balanced 3/5", "Strong 4/5", "Intense 5/5" \
+        "Subtle 1/6", "Moderate 2/6", "Balanced 3/6", "Strong 4/6", "Intense 5/6", "Fuckin' Red 6/6" \
     }
 
 #define PWM_FREQUENCIES                                                                                                \

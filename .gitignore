@@ -68,3 +68,4 @@ src/**/pippi
 !pippi/
 src/**/cpuclock
 !cpuclock/
+third-party/*

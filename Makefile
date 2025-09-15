@@ -1,7 +1,7 @@
 ###########################################################
 
 TARGET=Onion
-VERSION=4.4.0-beta3-koreysversion
+VERSION=4.4.0-beta2-koreysversion
 RA_SUBVERSION=1.20.0
 
 ###########################################################
